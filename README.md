@@ -1,19 +1,5 @@
 # seoul-it-blackjack
 
-## Seoul.It.Blackjack.Client DI 사용 예시
-
-```csharp
-using Microsoft.Extensions.DependencyInjection;
-using Seoul.It.Blackjack.Client;
-using Seoul.It.Blackjack.Client.Extensions;
-using Seoul.It.Blackjack.Client.Options;
-
-ServiceCollection services = new();
-services.AddBlackjackClient(options =>
-{
-    options.HubUrl = "http://localhost:5000/blackjack";
-});
-
 ServiceProvider provider = services.BuildServiceProvider();
 
 BlackjackClient client = provider.GetRequiredService<BlackjackClient>();
